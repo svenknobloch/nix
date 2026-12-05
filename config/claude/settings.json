@@ -1,0 +1,14 @@
+{
+  "sandbox": {
+    "enabled": true,
+    "autoAllowBashIfSandboxed": true,
+    "allowUnsandboxedCommands": true
+  },
+  "permissions": {
+    "defaultMode": "acceptEdits",
+    "deny": [
+      "Read(~/.ssh/**)",
+      "Edit(~/.ssh/**)"
+    ]
+  }
+}

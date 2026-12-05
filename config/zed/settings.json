@@ -1,0 +1,73 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "show_whitespaces": "all",
+  "agent": {
+    "tool_permissions": {
+      "default": "allow",
+      "tools": {}
+    },
+    "default_model": {
+      "provider": "openai-subscribed",
+      "model": "gpt-6-luna",
+      "enable_thinking": true,
+      "effort": "medium"
+    },
+    "dock": "left",
+    "favorite_models": [],
+    "model_parameters": []
+  },
+  "project_panel": {
+    "dock": "right"
+  },
+  "icon_theme": {
+    "mode": "dark",
+    "light": "Zed (Default)",
+    "dark": "Zed (Default)"
+  },
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false,
+    "anthropic_retention": false
+  },
+  "agent_servers": {
+    "Google Antigravity": {
+      "type": "custom",
+      "command": "/opt/homebrew/bin/agy",
+      "args": ["acp", "--sandbox"],
+      // Workaround for Antigravity's macOS Seatbelt sandbox blocking nix-darwin's
+      // `/run` and `/nix` paths (`Operation not permitted`). Both `SHELL` and `PATH`
+      // must be overridden so `agy` and sandboxed commands don't resolve Nix binaries
+      // and fall back to prompting outside the sandbox.
+      "env": {
+        "SHELL": "/bin/zsh",
+        "PATH": "/opt/homebrew/bin:/opt/homebrew/sbin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+      },
+      "favorite_config_option_values": {
+        "thinking_level": [
+          "medium"
+        ]
+      },
+      "default_config_options": {
+        "thinking_level": "medium",
+        "model": "gemini-4-argon"
+      },
+    },
+    "claude-acp": {
+      "type": "registry"
+    }
+  },
+  "ui_font_size": 16,
+  "buffer_font_size": 15,
+  "theme": {
+    "mode": "dark",
+    "light": "One Light",
+    "dark": "Catppuccin Mocha",
+  },
+}
