@@ -16,6 +16,8 @@
     brews = [
       "git"
       "jj"
+      "kubectl"
+      "talosctl"
     ];
 
     casks = [
