@@ -42,7 +42,14 @@
     "Google Antigravity": {
       "type": "custom",
       "command": "/opt/homebrew/bin/agy",
-      "args": ["acp", "--sandbox"],
+      "args": [
+        "acp",
+        "--sandbox",
+        "--add-dir",
+        "/Users/svenknobloch/.config/jj",
+        "--add-dir",
+        "/Users/svenknobloch/.config/git"
+      ],
       // Workaround for Antigravity's macOS Seatbelt sandbox blocking nix-darwin's
       // `/run` and `/nix` paths (`Operation not permitted`). Both `SHELL` and `PATH`
       // must be overridden so `agy` and sandboxed commands don't resolve Nix binaries

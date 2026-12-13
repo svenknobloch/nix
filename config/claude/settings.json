@@ -6,6 +6,10 @@
   },
   "permissions": {
     "defaultMode": "acceptEdits",
+    "additionalDirectories": [
+      "/Users/svenknobloch/.config/jj",
+      "/Users/svenknobloch/.config/git"
+    ],
     "deny": [
       "Read(~/.ssh/**)",
       "Edit(~/.ssh/**)"
