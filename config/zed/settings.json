@@ -7,6 +7,8 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "format_on_save": "on",
+  "autosave": "on_focus_change",
   "show_whitespaces": "all",
   "agent": {
     "tool_permissions": {
@@ -55,6 +57,8 @@
         ]
       },
       "default_config_options": {
+        "mode": "auto",
+        "thought_level": "high",
         "thinking_level": "medium",
         "model": "gemini-4-argon"
       },
