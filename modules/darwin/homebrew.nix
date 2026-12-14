@@ -17,6 +17,7 @@
       "git"
       "jj"
       "kubectl"
+      "rust"
       "talosctl"
     ];
 
