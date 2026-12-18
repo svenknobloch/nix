@@ -29,6 +29,7 @@
       "linear"
       "obsidian"
       "rectangle"
+      "signal"
       "whatsapp"
       "zed"
     ];
