@@ -8,6 +8,7 @@
   imports = [
     ./zed.nix
     ./ai-tools.nix
+    ./git.nix
   ];
 
   # Default helper for editable config files: creates an out-of-store symlink
