@@ -1,4 +1,8 @@
+{ username, ... }:
 {
+  # Add Cargo's user install directory (`~/.cargo/bin`) to PATH.
+  environment.systemPath = [ "/Users/${username}/.cargo/bin" ];
+
   programs.zsh = {
     enable = true;
 
