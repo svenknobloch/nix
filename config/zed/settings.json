@@ -58,16 +58,10 @@
         "SHELL": "/bin/zsh",
         "PATH": "/opt/homebrew/bin:/opt/homebrew/sbin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
       },
-      "favorite_config_option_values": {
-        "thinking_level": [
-          "medium"
-        ]
-      },
       "default_config_options": {
         "mode": "auto",
         "thought_level": "high",
-        "thinking_level": "medium",
-        "model": "gemini-4-argon"
+        "model": "gemini-4-neon"
       },
     },
     "claude-acp": {
